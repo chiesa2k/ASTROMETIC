@@ -1,0 +1,11 @@
+# ARQUIVO: main_tts_multi.py
+import asyncio
+from robo_core import iniciar_robo
+
+# Configure aqui o NOME que vai pro arquivo e o LINK
+MEUS_LINKS = {
+    "PICKING_NTT_MULTI": 'https://lookerstudio.google.com/reporting/9c31074a-88e5-4cbe-baae-9372d6dae0ad/page/p_960xu7q98c?pli=1&params=%7B%22df61%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580picking%22,%22df192%22:%22ORinclude%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580RK-H%25EE%2580%2581include%25EE%2580%25803%25EE%2580%2580NU%25EE%2580%2582%22,%22df69%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%25802%25C2%25BA%2520turno%22,%22df56%22:%22include%25EE%2580%25801%25EE%2580%2580IN%25EE%2580%258014%22%7D',
+}
+
+if __name__ == "__main__":
+    asyncio.run(iniciar_robo(MEUS_LINKS))
